@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <!-- Header Section -->
+    <View
+        android:id="@+id/viewHeader"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:background="@color/primary"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/ivAvatar"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_marginTop="48dp"
+        android:layout_marginStart="24dp"
+        android:src="@android:drawable/sym_def_app_icon"
+        android:background="@drawable/circle_bg_light"
+        android:padding="12dp"
+        app:tint="@color/primary"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvWelcomeTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="Dashboard Staff"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/ivAvatar"
+        app:layout_constraintTop_toTopOf="@id/ivAvatar" />
+
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selamat Datang, User"
+        android:textColor="#E0F2F1"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/tvWelcomeTitle"
+        app:layout_constraintTop_toBottomOf="@id/tvWelcomeTitle" />
+
+    <!-- Dashboard Grid Menu -->
+    <GridLayout
+        android:id="@+id/gridLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="32dp"
+        android:columnCount="2"
+        android:rowCount="2"
+        android:alignmentMode="alignMargins"
+        app:layout_constraintTop_toBottomOf="@id/viewHeader">
+
+        <!-- Menu 1: Input Request -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMenuInput"
+            style="@style/Widget.Material3.Button.ElevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="140dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="8dp"
+            android:text="Request Obat"
+            android:textColor="@color/primary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:backgroundTint="@color/white"
+            app:icon="@android:drawable/ic_menu_edit"
+            app:iconTint="@color/primary"
+            app:iconSize="40dp"
+            app:iconGravity="textTop"
+            app:iconPadding="12dp"
+            app:cornerRadius="16dp"
+            android:elevation="4dp"/>
+
+        <!-- Menu 2: Info Kesehatan -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMenuInfo"
+            style="@style/Widget.Material3.Button.ElevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="140dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="8dp"
+            android:text="Berita Sehat"
+            android:textColor="@color/secondary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:backgroundTint="@color/white"
+            app:icon="@android:drawable/ic_menu_mapmode"
+            app:iconTint="@color/secondary"
+            app:iconSize="40dp"
+            app:iconGravity="textTop"
+            app:iconPadding="12dp"
+            app:cornerRadius="16dp"
+            android:elevation="4dp"/>
+
+        <!-- Menu 3: About -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAbout"
+            style="@style/Widget.Material3.Button.ElevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="140dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="8dp"
+            android:text="Tentang App"
+            android:textColor="#F57C00"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:backgroundTint="@color/white"
+            app:icon="@android:drawable/ic_menu_info_details"
+            app:iconTint="#F57C00"
+            app:iconSize="40dp"
+            app:iconGravity="textTop"
+            app:iconPadding="12dp"
+            app:cornerRadius="16dp"
+            android:elevation="4dp"/>
+
+        <!-- Menu 4: Logout -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLogout"
+            style="@style/Widget.Material3.Button.ElevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="140dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="8dp"
+            android:text="Keluar"
+            android:textColor="@color/error"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:backgroundTint="@color/white"
+            app:icon="@android:drawable/ic_lock_power_off"
+            app:iconTint="@color/error"
+            app:iconSize="40dp"
+            app:iconGravity="textTop"
+            app:iconPadding="12dp"
+            app:cornerRadius="16dp"
+            android:elevation="4dp"/>
+
+    </GridLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pharmastock v1.0"
+        android:textColor="@color/gray_text"
+        android:textSize="12sp"
+        android:layout_marginBottom="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

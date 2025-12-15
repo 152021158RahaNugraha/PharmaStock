@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Modern Pharmacy Palette -->
+    <color name="primary">#00796B</color>      <!-- Teal 700 -->
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#B2DFDB</color>
+    
+    <color name="secondary">#0288D1</color>    <!-- Light Blue 700 -->
+    <color name="on_secondary">#FFFFFF</color>
+    
+    <color name="background">#F5F7FA</color>   <!-- Light Grayish Blue -->
+    <color name="surface">#FFFFFF</color>
+    <color name="error">#B00020</color>
+    
+    <color name="gray_text">#757575</color>
+    <color name="light_gray">#EEEEEE</color>
+</resources>
